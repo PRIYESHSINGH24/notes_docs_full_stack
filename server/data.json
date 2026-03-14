@@ -1,0 +1,27 @@
+{
+  "users": [
+    {
+      "id": "97c3d089-150f-459c-969a-2df14412d8ba",
+      "name": "asd",
+      "email": "asd@gmail.com",
+      "passwordHash": "$2a$10$qmckBx3c6VoyYCpTxKqLOOgNbTWGfqvvLlIeu1M.9.smfIfKHDzFW",
+      "createdAt": "2026-03-13T20:36:58.177Z"
+    },
+    {
+      "id": "1a6f4979-7769-4ecf-b79e-a97f299c5a6c",
+      "name": "Web Test",
+      "email": "webtest_1773471670@example.com",
+      "passwordHash": "$2a$10$I5QtccvKO56FTt9/cvkxY.PCVCX8NB4V846v3W9v3mLmi2QhZ/Ct2",
+      "createdAt": "2026-03-14T07:01:10.450Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "ecbc1efb-f9c2-4a9e-82ea-60170efe5d5b",
+      "userId": "1a6f4979-7769-4ecf-b79e-a97f299c5a6c",
+      "title": "hello",
+      "content": "world",
+      "createdAt": "2026-03-14T07:01:10.519Z"
+    }
+  ]
+}
